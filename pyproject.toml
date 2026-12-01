@@ -45,7 +45,7 @@ dev = [
     "fastmcp>=2.10.0",
     "pre-commit>=3.6.0",
     # ty is pre-1.0: pin exactly so new releases can't break CI unannounced
-    "ty==0.0.101",
+    "ty==0.0.112",
 ]
 
 # Quart's TestClientProtocol/QuartClient annotate __aexit__ with non-Optional
